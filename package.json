@@ -1,0 +1,27 @@
+{
+  "name": "quiz-maker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Paste any article and get a multiple-choice quiz where every answer is backed by a quote from the text.",
+  "author": "Arham Jamshaid",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^4.1.12"
+  }
+}

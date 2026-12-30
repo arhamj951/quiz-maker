@@ -6,7 +6,7 @@ Turn any article into a multiple-choice quiz. Every answer comes with a quote, a
 
 ![Quiz Maker: the article on the left with the supporting quote highlighted; the checked quiz on the right](docs/screenshot.png)
 
-I built quiz generation from published content in production. This is a standalone rebuild of the idea, written from scratch.
+An original app, designed and written from scratch. It explores how to trust AI-written questions by checking every answer against the source.
 
 ## What you can do
 
